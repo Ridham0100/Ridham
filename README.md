@@ -51,6 +51,7 @@
 
   <p>💼 <strong>Internship Experience:</strong></p>
   <ul>
+    <li>Maruti Suzuki India Ltd</li>
     <li>Creator's Bite (US Startup)</li>
     <li>Imarticus Learning</li>
   </ul>
